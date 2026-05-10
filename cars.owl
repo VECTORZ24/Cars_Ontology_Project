@@ -1,0 +1,1306 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9/"
+     xml:base="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:untitled-ontology-9="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasCharacteristic -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasCharacteristic">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasGeneration -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasGeneration">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarGeneration"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasMake -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasMake">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMake"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasModel -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasModel">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasOriginCountry -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasOriginCountry">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarOriginCountry"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasTransmissionType -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasTransmissionType">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarTransmissionType"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasImageURL -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasImageURL">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasPrice -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasPrice">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasYear -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasYear">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Airbag -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Airbag">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#AllWheelDrive -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#AllWheelDrive">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Autonomous -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Autonomous">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Battery -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Battery">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#BrakeSystem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#BrakeSystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#TransportVehicle"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarBodyType -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarBodyType">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarComponent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarDrivetrainType -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarDrivetrainType">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarGeneration -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarGeneration">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMake -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMake">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMarketSegment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMarketSegment">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarOriginCountry -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarOriginCountry">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarSafetyRating -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarSafetyRating">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarTransmissionType -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarTransmissionType">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Chassis -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Chassis">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Convertible -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Convertible">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Electric -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Electric">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#ElectricMotor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#ElectricMotor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Engine -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Engine">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Exhaust -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Exhaust">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FiveStar -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FiveStar">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarSafetyRating"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FourByFour -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FourByFour">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FourStar -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FourStar">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarSafetyRating"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FrontWheelDrive -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FrontWheelDrive">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarDrivetrainType"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FuelSystem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FuelSystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Hybrid -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Hybrid">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Luxury -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Luxury">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#OffRoad -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#OffRoad">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#RearWheelDrive -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#RearWheelDrive">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarDrivetrainType"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#SUV -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#SUV">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarBodyType"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Sedan -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Sedan">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarBodyType"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Sport -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Sport">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#SteeringSystem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#SteeringSystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Suspension -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Suspension">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Transmission -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Transmission">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#TransportVehicle -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#TransportVehicle"/>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Truck -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Truck">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarBodyType"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Turbocharged -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Turbocharged">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Wallys_Wolf_Manual -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Wallys_Wolf_Manual">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasMake"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Wallys"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasModel"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Wolf"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasOriginCountry"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Tunisia"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#hasTransmissionType"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Manual"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#A_Class -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#A_Class">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+        <untitled-ontology-9:hasTransmissionType rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Automatic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Automatic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Automatic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarTransmissionType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#BMW -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#BMW">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMake"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#BMW_Series3_Automatic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#BMW_Series3_Automatic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Hybrid"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Luxury"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Sport"/>
+        <untitled-ontology-9:hasGeneration rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#SeventhGen"/>
+        <untitled-ontology-9:hasMake rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#BMW"/>
+        <untitled-ontology-9:hasModel rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Series3"/>
+        <untitled-ontology-9:hasOriginCountry rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Germany"/>
+        <untitled-ontology-9:hasTransmissionType rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Automatic"/>
+        <untitled-ontology-9:hasImageURL>https://catalogue.automobile.tn/big/2025/11/47224.webp?t=1</untitled-ontology-9:hasImageURL>
+        <untitled-ontology-9:hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">33500</untitled-ontology-9:hasPrice>
+        <untitled-ontology-9:hasYear rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2021</untitled-ontology-9:hasYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#BMW_X5_Automatic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#BMW_X5_Automatic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Hybrid"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Luxury"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Sport"/>
+        <untitled-ontology-9:hasGeneration rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FourthGen"/>
+        <untitled-ontology-9:hasMake rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#BMW"/>
+        <untitled-ontology-9:hasModel rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#X5"/>
+        <untitled-ontology-9:hasOriginCountry rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Germany"/>
+        <untitled-ontology-9:hasTransmissionType rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Automatic"/>
+        <untitled-ontology-9:hasImageURL>https://catalogue.automobile.tn/big/2025/09/47141.webp?t=1</untitled-ontology-9:hasImageURL>
+        <untitled-ontology-9:hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">42900</untitled-ontology-9:hasPrice>
+        <untitled-ontology-9:hasYear rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2020</untitled-ontology-9:hasYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Blazer -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Blazer">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CVT -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CVT">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarTransmissionType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#C_Class -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#C_Class">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Camry -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Camry">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Captiva -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Captiva">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Chevrolet -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Chevrolet">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMake"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Classic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Classic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarGeneration"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Corolla -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Corolla">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#DualClutch -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#DualClutch">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarTransmissionType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#EV9 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#EV9">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Economy -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Economy">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMarketSegment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Edge -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Edge">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Electric -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Electric">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FifthGen -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FifthGen">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarGeneration"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FirstGen -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FirstGen">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarGeneration"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Ford -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Ford">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMake"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Ford_Mustang_Automatic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Ford_Mustang_Automatic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Hybrid"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Sport"/>
+        <untitled-ontology-9:hasGeneration rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#SeventhGen"/>
+        <untitled-ontology-9:hasMake rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Ford"/>
+        <untitled-ontology-9:hasModel rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Mustang"/>
+        <untitled-ontology-9:hasOriginCountry rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#USA"/>
+        <untitled-ontology-9:hasTransmissionType rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Automatic"/>
+        <untitled-ontology-9:hasImageURL>https://cms-assets.autoscout24.com/uaddx06iwzdz/6w3WbaufrPylttArJPqS36/a4a52ac6901cfcb1b578f19e8644dbbe/ford-mustang-l-01.jpg?w=1100&amp;fm=webp</untitled-ontology-9:hasImageURL>
+        <untitled-ontology-9:hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">26300</untitled-ontology-9:hasPrice>
+        <untitled-ontology-9:hasYear rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2019</untitled-ontology-9:hasYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FourthGen -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FourthGen">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarGeneration"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#GT -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#GT">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#G_Class -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#G_Class">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Germany -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Germany">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarOriginCountry"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Honda -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Honda">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMake"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Hybrid -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Hybrid">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Japan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Japan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarOriginCountry"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#KIA_Picanto_Automatic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#KIA_Picanto_Automatic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Petrol"/>
+        <untitled-ontology-9:hasGeneration rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#ThirdGen"/>
+        <untitled-ontology-9:hasMake rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Kia"/>
+        <untitled-ontology-9:hasModel rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Picanto"/>
+        <untitled-ontology-9:hasOriginCountry rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Korea"/>
+        <untitled-ontology-9:hasTransmissionType rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Automatic"/>
+        <untitled-ontology-9:hasImageURL>https://catalogue.automobile.tn/big/2024/08/47191.webp?t=1</untitled-ontology-9:hasImageURL>
+        <untitled-ontology-9:hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15600</untitled-ontology-9:hasPrice>
+        <untitled-ontology-9:hasYear rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2023</untitled-ontology-9:hasYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#KIA_Picanto_Manual -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#KIA_Picanto_Manual">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Petrol"/>
+        <untitled-ontology-9:hasGeneration rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#ThirdGen"/>
+        <untitled-ontology-9:hasMake rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Kia"/>
+        <untitled-ontology-9:hasModel rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Picanto"/>
+        <untitled-ontology-9:hasOriginCountry rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Korea"/>
+        <untitled-ontology-9:hasTransmissionType rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Manual"/>
+        <untitled-ontology-9:hasImageURL>https://catalogue.automobile.tn/big/2024/08/47190.webp?t=1774533636</untitled-ontology-9:hasImageURL>
+        <untitled-ontology-9:hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10900</untitled-ontology-9:hasPrice>
+        <untitled-ontology-9:hasYear rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2018</untitled-ontology-9:hasYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#KIA_Rio_Automatic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#KIA_Rio_Automatic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Petrol"/>
+        <untitled-ontology-9:hasGeneration rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FourthGen"/>
+        <untitled-ontology-9:hasMake rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Kia"/>
+        <untitled-ontology-9:hasModel rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Rio"/>
+        <untitled-ontology-9:hasOriginCountry rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Korea"/>
+        <untitled-ontology-9:hasTransmissionType rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Automatic"/>
+        <untitled-ontology-9:hasImageURL>https://news.automobile.tn/2016/09/kia-devoile-la-nouvelle-rio-737_max.webp?t=1472684400</untitled-ontology-9:hasImageURL>
+        <untitled-ontology-9:hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">17800</untitled-ontology-9:hasPrice>
+        <untitled-ontology-9:hasYear rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2024</untitled-ontology-9:hasYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#KIA_Rio_Manual -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#KIA_Rio_Manual">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Petrol"/>
+        <untitled-ontology-9:hasGeneration rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FourthGen"/>
+        <untitled-ontology-9:hasMake rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Kia"/>
+        <untitled-ontology-9:hasModel rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Rio"/>
+        <untitled-ontology-9:hasOriginCountry rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Korea"/>
+        <untitled-ontology-9:hasTransmissionType rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Manual"/>
+        <untitled-ontology-9:hasImageURL>https://news.automobile.tn/2016/09/kia-devoile-la-nouvelle-rio-737_max.webp?t=1472684400</untitled-ontology-9:hasImageURL>
+        <untitled-ontology-9:hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">14400</untitled-ontology-9:hasPrice>
+        <untitled-ontology-9:hasYear rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2022</untitled-ontology-9:hasYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Kia -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Kia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMake"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Korea -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Korea">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarOriginCountry"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Luxury -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Luxury">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Manual -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Manual">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarTransmissionType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Mercedes -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Mercedes">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMake"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Mercedes_A_Class_Automatic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Mercedes_A_Class_Automatic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Hybrid"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Luxury"/>
+        <untitled-ontology-9:hasGeneration rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FourthGen"/>
+        <untitled-ontology-9:hasMake rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Mercedes"/>
+        <untitled-ontology-9:hasModel rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#A_Class"/>
+        <untitled-ontology-9:hasOriginCountry rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Germany"/>
+        <untitled-ontology-9:hasTransmissionType rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Automatic"/>
+        <untitled-ontology-9:hasImageURL>https://www.wandaloo.com/files/Voiture-Neuve/mercedes-classe-a.jpg</untitled-ontology-9:hasImageURL>
+        <untitled-ontology-9:hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">25000</untitled-ontology-9:hasPrice>
+        <untitled-ontology-9:hasYear rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2020</untitled-ontology-9:hasYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Mercedes_C_Class_Automatic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Mercedes_C_Class_Automatic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Hybrid"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Luxury"/>
+        <untitled-ontology-9:hasGeneration rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FifthGen"/>
+        <untitled-ontology-9:hasMake rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Mercedes"/>
+        <untitled-ontology-9:hasModel rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#C_Class"/>
+        <untitled-ontology-9:hasOriginCountry rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Germany"/>
+        <untitled-ontology-9:hasTransmissionType rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Automatic"/>
+        <untitled-ontology-9:hasImageURL>https://catalogue.automobile.tn/big/2023/09/46674.webp?t=1</untitled-ontology-9:hasImageURL>
+        <untitled-ontology-9:hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">41500</untitled-ontology-9:hasPrice>
+        <untitled-ontology-9:hasYear rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2022</untitled-ontology-9:hasYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Mercedes_G_Class_Automatic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Mercedes_G_Class_Automatic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Hybrid"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Luxury"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#OffRoad"/>
+        <untitled-ontology-9:hasGeneration rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#SecondGen"/>
+        <untitled-ontology-9:hasMake rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Mercedes"/>
+        <untitled-ontology-9:hasModel rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#G_Class"/>
+        <untitled-ontology-9:hasOriginCountry rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Germany"/>
+        <untitled-ontology-9:hasTransmissionType rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Automatic"/>
+        <untitled-ontology-9:hasImageURL>https://catalogue.automobile.tn/big/2025/08/47425.webp?t=1</untitled-ontology-9:hasImageURL>
+        <untitled-ontology-9:hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">126200</untitled-ontology-9:hasPrice>
+        <untitled-ontology-9:hasYear rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2021</untitled-ontology-9:hasYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#MidRange -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#MidRange">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMarketSegment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Model3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Model3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#ModelS -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#ModelS">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#ModelX -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#ModelX">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Modern -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Modern">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarGeneration"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Mrecedes_S_Class_Automatic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Mrecedes_S_Class_Automatic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Hybrid"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Luxury"/>
+        <untitled-ontology-9:hasGeneration rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#SeventhGen"/>
+        <untitled-ontology-9:hasMake rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Mercedes"/>
+        <untitled-ontology-9:hasModel rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#S_Class"/>
+        <untitled-ontology-9:hasOriginCountry rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Germany"/>
+        <untitled-ontology-9:hasTransmissionType rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Automatic"/>
+        <untitled-ontology-9:hasImageURL>https://catalogue.automobile.tn/big/2024/09/47125.webp?t=1732271785</untitled-ontology-9:hasImageURL>
+        <untitled-ontology-9:hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">82000</untitled-ontology-9:hasPrice>
+        <untitled-ontology-9:hasYear rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2019</untitled-ontology-9:hasYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Mustang -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Mustang">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#OffRoad -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#OffRoad">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Onix_Plus -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Onix_Plus">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Petrol -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Petrol">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Picanto -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Picanto">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Pilot -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Pilot">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Premium -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Premium">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMarketSegment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Prius -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Prius">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Ranger -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Ranger">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Ridgeline -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Ridgeline">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Rio -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Rio">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#S_Class -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#S_Class">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#SecondGen -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#SecondGen">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarGeneration"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Series3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Series3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#SeventhGen -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#SeventhGen">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarGeneration"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Sport -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Sport">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Supercar -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Supercar">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMarketSegment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Taurus -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Taurus">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Tesla -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Tesla">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMake"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Tesla_Model3_Automatic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Tesla_Model3_Automatic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Electric"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Sport"/>
+        <untitled-ontology-9:hasGeneration rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FirstGen"/>
+        <untitled-ontology-9:hasMake rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Tesla"/>
+        <untitled-ontology-9:hasModel rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Model3"/>
+        <untitled-ontology-9:hasOriginCountry rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#USA"/>
+        <untitled-ontology-9:hasTransmissionType rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Automatic"/>
+        <untitled-ontology-9:hasImageURL>https://www.voitureelectrique.ma/wp/wp-content/uploads/2022/09/Tesla-Model-3.jpg</untitled-ontology-9:hasImageURL>
+        <untitled-ontology-9:hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">35400</untitled-ontology-9:hasPrice>
+        <untitled-ontology-9:hasYear rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2023</untitled-ontology-9:hasYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#ThirdGen -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#ThirdGen">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarGeneration"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Toyota -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Toyota">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMake"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Toyota_Corolla_Automatic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Toyota_Corolla_Automatic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Car"/>
+        <untitled-ontology-9:hasCharacteristic rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Petrol"/>
+        <untitled-ontology-9:hasGeneration rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#12th"/>
+        <untitled-ontology-9:hasMake rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Tesla"/>
+        <untitled-ontology-9:hasModel rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Corolla"/>
+        <untitled-ontology-9:hasOriginCountry rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Japan"/>
+        <untitled-ontology-9:hasTransmissionType rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Automatic"/>
+        <untitled-ontology-9:hasImageURL>https://hips.hearstapps.com/hmg-prod/images/2025-toyota-gr-corolla-139-67167283749ce.jpg?crop=0.679xw:0.510xh;0.146xw,0.380xh&amp;resize=1800:*</untitled-ontology-9:hasImageURL>
+        <untitled-ontology-9:hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">19200</untitled-ontology-9:hasPrice>
+        <untitled-ontology-9:hasYear rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2022</untitled-ontology-9:hasYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Tunisia -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Tunisia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarOriginCountry"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#USA -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#USA">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarOriginCountry"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Vintage -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Vintage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarGeneration"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Wallys -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Wallys">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMake"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Wolf -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Wolf">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#X5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#X5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#12th -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#12th">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarGeneration"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Airbag"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Battery"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#BrakeSystem"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Chassis"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#ElectricMotor"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Engine"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Exhaust"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FuelSystem"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#SteeringSystem"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Suspension"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Transmission"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#AllWheelDrive"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Autonomous"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Convertible"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Electric"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#FourByFour"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Hybrid"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Luxury"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#OffRoad"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#Turbocharged"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarBodyType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarCharacteristic"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarComponent"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarDrivetrainType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarGeneration"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMake"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarMarketSegment"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarModel"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarOriginCountry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarSafetyRating"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/3/untitled-ontology-9#CarTransmissionType"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

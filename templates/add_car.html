@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add New Car</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: #f3f5fa;}
+        .ac-container {
+            max-width: 500px; margin: 50px auto;
+            background: white; border-radius: 16px;
+            box-shadow: 0 4px 24px rgba(68,68,120,0.12);
+            padding: 36px 30px 27px 30px;
+        }
+        h2 { text-align:center; color:#244193; font-size:2em; margin-top:0;}
+        form { display:flex; flex-direction:column; gap:19px;}
+        label { font-weight:500; color:#22385b;}
+        input[type="text"], input[type="number"], select {
+            border:1.1px solid #b5bfd8; border-radius:7px; padding:7px 10px; font-size:1em;
+        }
+        input[type="number"] {width:100px;}
+        .checkbox-row { display:flex; flex-wrap:wrap; gap:17px 25px;}
+        .checkbox-row label { font-weight:400;color:#354a70;}
+        .submit-btn {
+            background:#2565d8;color:white;border:none;border-radius:7px;
+            padding:11px 22px;font-size:1.1em;font-weight:600;cursor:pointer;
+            transition:background 0.15s;box-shadow:0 1.5px 7px rgba(56,98,180,0.08);
+        }
+        .submit-btn:hover { background:#1e40a0; }
+        .result-msg { text-align:center; margin-top:14px;font-size:1.10em;}
+        .back-link { margin-top: 17px; text-align: center;}
+        .back-link a { color: #1a359a; text-decoration:underline; font-size:1.0em;}
+        .back-link a:hover { color: #2565d8;}
+    </style>
+</head>
+<body>
+<div class="ac-container">
+    <h2>Add New Car</h2>
+    <form id="add-car-form">
+        <label>Car Name: <input name="car_name" type="text" required></label>
+        <label>Make: <input name="car_make" type="text" required></label>
+        <label>Model: <input name="car_model" type="text" required></label>
+        <label>Country: <input name="country" type="text" required></label>
+        <label>Transmission:
+            <select name="transmission" required>
+                <option value="">--Select--</option>
+                <option value="Automatic">Automatic</option>
+                <option value="Manual">Manual</option>
+            </select>
+        </label>
+        <label>Year: <input name="year" type="number" min="1900" max="2100" required></label>
+        <label>Price (USD): <input name="price" type="number" min="0" required></label>
+        <label>Characteristics:</label>
+        <div class="checkbox-row">
+            <label><input type="checkbox" name="characteristics" value="Hybrid"> Hybrid</label>
+            <label><input type="checkbox" name="characteristics" value="Luxury"> Luxury</label>
+            <label><input type="checkbox" name="characteristics" value="OffRoad"> OffRoad</label>
+            <label><input type="checkbox" name="characteristics" value="Sport"> Sport</label>
+            <label><input type="checkbox" name="characteristics" value="Electric"> Electric</label>
+            <label><input type="checkbox" name="characteristics" value="Petrol"> Petrol</label>
+        </div>
+        <button type="submit" class="submit-btn">Add Car</button>
+    </form>
+    <div class="result-msg" id="result-msg"></div>
+    <div class="back-link"><a href="index.html">&larr; Back to Inventory</a></div>
+</div>
+<script>
+document.getElementById('add-car-form').onsubmit = function(e) {
+    e.preventDefault();
+    const form = e.target;
+    const formData = new FormData(form);
+    const data = {
+        car_name: formData.get('car_name'),
+        car_make: formData.get('car_make'),
+        car_model: formData.get('car_model'),
+        country: formData.get('country'),
+        transmission: formData.get('transmission'),
+        year: parseInt(formData.get('year')),
+        price: parseInt(formData.get('price')),
+        characteristics: formData.getAll('characteristics')
+    };
+    fetch('/api/add_car', {
+        method: "POST",
+        headers: {"Content-Type":"application/json"},
+        body: JSON.stringify(data)
+    })
+    .then(r => r.json())
+    .then(resp => {
+        document.getElementById('result-msg').textContent = resp.message;
+        if(resp.success) form.reset();
+    })
+    .catch(err => {
+        document.getElementById('result-msg').textContent = "Something went wrong!";
+    });
+};
+</script>
+</body>
+</html>
